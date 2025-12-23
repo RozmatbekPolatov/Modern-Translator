@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Language Translator</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <h1>Language Translator</h1>
+
+  <div class="translator">
+    <textarea id="fromText" placeholder="Enter text"></textarea>
+    <textarea id="toText" placeholder="Translation"></textarea>
+  </div>
+
+  <div class="controls">
+    <div class="icons">
+      <span id="fromSpeak">🔊</span>
+      <span id="fromCopy">📋</span>
+    </div>
+
+    <select id="fromLang"></select>
+
+    <span id="exchange">⇄</span>
+    <select id="toLang"></select>
+
+    <div class="icons">
+      <span id="toSpeak">🔊</span>
+      <span id="toCopy">📋</span>
+    </div>
+  </div>
+
+  <button id="translateBtn">Translate</button>
+</div>
+
+<script src="languages.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
